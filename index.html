@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ProXpress Plumbing Atlanta & Drain Cleaning — 24/7 emergency plumbing, drain cleaning, and repairs in Atlanta, GA. Call (470) 300-4122.">
+  <title>ProXpress Plumbing Atlanta & Drain Cleaning | 24/7 Plumber</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="home">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="container hero-content">
+        <h1>Atlanta's Trusted <em>Plumbing & Drain Experts</em> — Available 24/7</h1>
+        <p class="hero-sub">Fast, honest, and affordable plumbing services in Atlanta, GA. We show up when you need us most.</p>
+        <div class="hero-buttons">
+          <a href="tel:+14703004122" class="btn btn-primary">Call Now: (470) 300-4122</a>
+          <a href="contact.html" class="btn btn-secondary">Get a Free Estimate</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-badges">
+      <div class="container badges-grid">
+        <div class="badge">
+          <div class="badge-icon">⭐</div>
+          <strong>4.6 Stars on Google</strong>
+          <span>Trusted by Atlanta homeowners</span>
+        </div>
+        <div class="badge">
+          <div class="badge-icon">🚨</div>
+          <strong>24/7 Emergency Service</strong>
+          <span>Always here when you need us</span>
+        </div>
+        <div class="badge">
+          <div class="badge-icon">📍</div>
+          <strong>Serving Atlanta & Surrounding Areas</strong>
+          <span>Local experts you can count on</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-header">
+          <h2>Our Plumbing Services</h2>
+          <p>From emergency repairs to full installations, ProXpress handles it all with professionalism and care.</p>
+          <div class="accent-line"></div>
+        </div>
+        <div class="services-grid" id="homeServicesGrid"></div>
+        <div style="text-align:center;margin-top:2.5rem;">
+          <a href="tel:+14703004122" class="btn btn-primary">Call Now: (470) 300-4122</a>
+        </div>
+      </div>
+    </section>
+
+    <section style="background:var(--navy);">
+      <div class="container">
+        <div class="section-header">
+          <h2>Why Choose ProXpress?</h2>
+          <p>We're built on trust, speed, and quality workmanship.</p>
+          <div class="accent-line"></div>
+        </div>
+        <div class="why-grid">
+          <div class="why-card">
+            <h3>💰 Honest & Transparent Pricing</h3>
+            <p>No surprise fees. We tell you the cost upfront.</p>
+          </div>
+          <div class="why-card">
+            <h3>⚡ Fast Response Times</h3>
+            <p>We arrive quickly, especially for emergencies.</p>
+          </div>
+          <div class="why-card">
+            <h3>🔧 Experienced Technicians</h3>
+            <p>Knowledgeable, courteous, and professional every time.</p>
+          </div>
+          <div class="why-card">
+            <h3>🕐 Available 24/7</h3>
+            <p>Day, night, weekends, and holidays. We're always here.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>What Our Customers Say</h2>
+          <p>Real reviews from real Atlanta homeowners.</p>
+          <div class="accent-line"></div>
+        </div>
+        <div class="reviews-carousel">
+          <div class="reviews-track" id="reviewsTrack"></div>
+          <div class="reviews-nav">
+            <button id="reviewPrev" aria-label="Previous review">‹</button>
+            <button id="reviewNext" aria-label="Next review">›</button>
+          </div>
+        </div>
+        <p class="google-rating"><strong>⭐ 4.6 stars · 49 reviews on Google</strong></p>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container">
+        <h2>Need a Plumber Right Now?</h2>
+        <p>We're available 24/7 for emergencies and same-day service across Atlanta.</p>
+        <a href="tel:+14703004122" class="btn">Call Now: (470) 300-4122</a>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/main.js"></script>
+  <script>
+    document.getElementById("homeServicesGrid").innerHTML = SERVICES.map(s => `
+      <article class="service-card">
+        <div class="service-icon">${s.icon}</div>
+        <h3>${s.name}</h3>
+        <p>${s.shortDesc}</p>
+        <a href="services/${s.slug}.html">Learn More →</a>
+      </article>
+    `).join("");
+
+    document.getElementById("reviewsTrack").innerHTML = REVIEWS.map(r => `
+      <div class="review-card">
+        <div class="review-inner">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p class="review-text">"${r.text}"</p>
+          <p class="review-author">— ${r.author}</p>
+        </div>
+      </div>
+    `).join("");
+  </script>
+</body>
+</html>

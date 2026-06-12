@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact ProXpress Plumbing Atlanta for a free estimate. Call (470) 300-4122 — open 24/7.">
+  <title>Contact Us | ProXpress Plumbing Atlanta</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="contact">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Contact ProXpress Plumbing</h1>
+        <p>Request a free estimate or call us anytime — we're available 24 hours a day, 7 days a week.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container contact-grid">
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="form-group">
+            <label for="service">Service Needed</label>
+            <select id="service" name="service" required>
+              <option value="">Select a service...</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Send Message</button>
+        </form>
+
+        <div class="contact-info">
+          <h3>Get In Touch</h3>
+          <div class="info-item">
+            <div class="info-icon">📞</div>
+            <div>
+              <strong>Phone</strong>
+              <a href="tel:+14703004122">(470) 300-4122</a>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">📍</div>
+            <div>
+              <strong>Address</strong>
+              <span>458 85th Cir #101, Atlanta, GA 30349</span>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">🕐</div>
+            <div>
+              <strong>Hours</strong>
+              <span>Open 24 hours, 7 days a week</span>
+            </div>
+          </div>
+          <a href="tel:+14703004122" class="btn btn-primary" style="margin-top:1rem;">Call Now: (470) 300-4122</a>
+        </div>
+      </div>
+
+      <div class="container map-container">
+        <iframe
+          title="ProXpress Plumbing location map"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://maps.google.com/maps?q=458+85th+Cir+%23101,+Atlanta,+GA+30349&output=embed">
+        </iframe>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="js/main.js"></script>
+  <script>
+    const select = document.getElementById("service");
+    SERVICES.forEach(s => {
+      const opt = document.createElement("option");
+      opt.value = s.name;
+      opt.textContent = s.name;
+      select.appendChild(opt);
+    });
+  </script>
+</body>
+</html>

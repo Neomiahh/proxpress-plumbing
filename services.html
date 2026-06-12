@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Full plumbing services in Atlanta — drain cleaning, sewer repair, water heaters, emergency plumbing 24/7. ProXpress Plumbing.">
+  <title>Services | ProXpress Plumbing Atlanta</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="services">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Our Plumbing Services</h1>
+        <p>Professional plumbing solutions for every need — from routine maintenance to 24/7 emergencies.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="services-grid" id="servicesPageGrid"></div>
+        <div style="text-align:center;margin-top:3rem;">
+          <a href="tel:+14703004122" class="btn btn-primary">Call Now: (470) 300-4122</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container">
+        <h2>Not Sure Which Service You Need?</h2>
+        <p>Call us and we'll diagnose the problem and recommend the right solution.</p>
+        <a href="tel:+14703004122" class="btn">Call Now: (470) 300-4122</a>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="js/main.js"></script>
+  <script>
+    document.getElementById("servicesPageGrid").innerHTML = SERVICES.map(s => `
+      <article class="service-card">
+        <div class="service-icon">${s.icon}</div>
+        <h3>${s.name}</h3>
+        <p>${s.shortDesc}</p>
+        <a href="services/${s.slug}.html">Learn More →</a>
+      </article>
+    `).join("");
+  </script>
+</body>
+</html>

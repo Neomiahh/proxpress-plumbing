@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Read Google reviews for ProXpress Plumbing Atlanta — 4.6 stars from 49 reviews. Trusted local plumbers.">
+  <title>Reviews | ProXpress Plumbing Atlanta</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="reviews">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Customer Reviews</h1>
+        <p>See why Atlanta homeowners trust ProXpress Plumbing for honest, reliable service.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="reviews-grid" id="reviewsGrid"></div>
+        <p class="google-rating"><strong>⭐ 4.6 stars · 49 reviews on Google</strong></p>
+        <div style="text-align:center;margin-top:2rem;">
+          <a href="tel:+14703004122" class="btn btn-primary">Call Now: (470) 300-4122</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="js/main.js"></script>
+  <script>
+    document.getElementById("reviewsGrid").innerHTML = REVIEWS.map(r => `
+      <article class="review-inner">
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p class="review-text">"${r.text}"</p>
+        <p class="review-author">— ${r.author}</p>
+      </article>
+    `).join("");
+  </script>
+</body>
+</html>
